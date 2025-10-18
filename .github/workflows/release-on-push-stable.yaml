@@ -118,7 +118,7 @@ jobs:
               .sort((a, b) => new Date(a.merged_at) - new Date(b.merged_at))
               .pop();
             if (!hit) {
-              const q = `repo:${owner}/${repo} is:pr is:merged in:title "v${rawVersion}" base:${base}`;
+              const q = `repo:${owner}/${repo} is:pr is:merged base:${base} (in:title "v${rawVersion}" OR in:title "${rawVersion}")`;
               try {
                 const search = await github.rest.search.issuesAndPullRequests({ q, per_page: 5, sort: 'updated', order: 'desc' });
                 const item = (search.data.items || [])[0];
@@ -660,7 +660,7 @@ jobs:
             let pulls = await listClosed({ base });
             let hit = (pulls || []).find(pr => pr.merged_at && titleRe.test(pr.title || ''));
             if (!hit) {
-              const q = `repo:${owner}/${repo} is:pr is:merged in:title "v${rawVersion}" base:${base}`;
+              const q = `repo:${owner}/${repo} is:pr is:merged base:${base} (in:title "v${rawVersion}" OR in:title "${rawVersion}")`;
               try {
                 const search = await github.rest.search.issuesAndPullRequests({ q, per_page: 5, sort: 'updated', order: 'desc' });
                 const item = (search.data.items || [])[0];

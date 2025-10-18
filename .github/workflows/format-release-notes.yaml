@@ -97,7 +97,7 @@ jobs:
             core.setOutput('mode', isBeta ? 'beta' : 'stable');
 
             // Choose base branch for PR discovery: prerelease -> pre/beta, else default
-            const base = isBeta ? 'pre/beta' : defaultBranch;
+            const base = isBeta ? 'pre/beta' : 'main';
             core.setOutput('base', base);
 
       - name: Skip if already formatted (channel sentinel present)
