@@ -1,5 +1,13 @@
 # Changelog
 
+## [5.13.0](https://github.com/Lich5/ng-betalich/compare/v5.12.13...v5.13.0) (2025-10-18)
+
+
+### Features
+
+* **all:** socket configurator to better guard TCPSocket ([#13](https://github.com/Lich5/ng-betalich/issues/13)) ([1ebbfaa](https://github.com/Lich5/ng-betalich/commit/1ebbfaa1e8135092b6c3bd0faa0565c28ae60f93))
+* **gs:** add olib Container; ([#10](https://github.com/Lich5/ng-betalich/issues/10)) ([853742c](https://github.com/Lich5/ng-betalich/commit/853742cbf48e47ebfa36d301fd7f2b0d459596ab))
+
 ## [5.12.13](https://github.com/Lich5/ng-betalich/compare/v5.12.12...v5.12.13) (2025-10-18)
 
 
