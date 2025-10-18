@@ -1,5 +1,12 @@
 # Changelog
 
+## [5.14.0](https://github.com/Lich5/ng-betalich/compare/v5.13.1...v5.14.0) (2025-10-18)
+
+
+### Features
+
+* **all:** clean login refactor for yaml and account management ([#7](https://github.com/Lich5/ng-betalich/issues/7)) ([fc020e7](https://github.com/Lich5/ng-betalich/commit/fc020e70ecac08b389b1f37a36e850a9c1dc59f5))
+
 ## [5.13.1](https://github.com/Lich5/ng-betalich/compare/v5.13.0...v5.13.1) (2025-10-18)
 
 
