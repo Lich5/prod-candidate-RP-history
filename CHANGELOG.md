@@ -1,5 +1,12 @@
 # Changelog
 
+## [5.13.1](https://github.com/Lich5/ng-betalich/compare/v5.13.0...v5.13.1) (2025-10-18)
+
+
+### Bug Fixes
+
+* **dr:** support meta:trashcan tag for DRCI.dispose_trash ([#14](https://github.com/Lich5/ng-betalich/issues/14)) ([47b8c15](https://github.com/Lich5/ng-betalich/commit/47b8c156814205cafd056008c53e83421e1c75da))
+
 ## [5.13.0](https://github.com/Lich5/ng-betalich/compare/v5.12.13...v5.13.0) (2025-10-18)
 
 
