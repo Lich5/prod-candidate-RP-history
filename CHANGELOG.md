@@ -1,5 +1,12 @@
 # Changelog
 
+## [5.15.0](https://github.com/Lich5/ng-betalich/compare/v5.14.0...v5.15.0) (2025-10-18)
+
+
+### Features
+
+* **all:** Refocus Frontend ([#11](https://github.com/Lich5/ng-betalich/issues/11)) ([19cf1b5](https://github.com/Lich5/ng-betalich/commit/19cf1b5d2c5e3a89758908c9971dd32126b75896))
+
 ## [5.14.0](https://github.com/Lich5/ng-betalich/compare/v5.13.1...v5.14.0) (2025-10-18)
 
 
